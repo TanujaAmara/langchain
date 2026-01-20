@@ -10,6 +10,9 @@ langchain-google-genai
 duckduckgo-search
 faiss-cpu
 numexpr
+python-dotenv
+ddgs
 #search tool
 wikipedia
 arxiv
+
